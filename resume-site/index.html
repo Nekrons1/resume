@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Андрей Буянов — Game Designer</title>
+<meta name="description" content="Резюме геймдизайнера: баланс боевых систем, CCG, экономика F2P. Опыт с 2019 года.">
+<meta property="og:title" content="Андрей Буянов — Game Designer">
+<meta property="og:description" content="Баланс боевых систем, CCG, экономика F2P. Call of Myth, Cryptobots, World of Warships.">
+<meta property="og:type" content="profile">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #1e2329;
+    --muted: #5a6270;
+    --accent: #2b4c7e;
+    --accent-soft: #e8eef7;
+    --line: #dfe3ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151a;
+      --card: #1a1e25;
+      --text: #e6e9ee;
+      --muted: #9aa3b2;
+      --accent: #8fb0e3;
+      --accent-soft: #232c3a;
+      --line: #2c323c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .page {
+    max-width: 860px;
+    margin: 40px auto;
+    padding: 48px 56px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  header { margin-bottom: 8px; }
+  h1 { margin: 0; font-size: 2.1rem; line-height: 1.2; letter-spacing: -0.01em; }
+  .role { margin: 6px 0 14px; color: var(--accent); font-size: 1.1rem; font-weight: 500; }
+  .contacts { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0; padding: 0; list-style: none; }
+  .contacts a {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 12px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent);
+    text-decoration: none; font-size: 0.92rem; font-weight: 500;
+  }
+  .contacts a:hover { text-decoration: underline; }
+  .contacts svg { width: 15px; height: 15px; fill: currentColor; }
+  h2 {
+    margin: 36px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--accent);
+    color: var(--accent);
+    font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  p { margin: 0 0 10px; }
+  ul { margin: 4px 0 10px; padding-left: 20px; }
+  li { margin: 3px 0; }
+  li::marker { color: var(--accent); }
+  .achievements li strong { color: var(--text); }
+  .job { margin: 0 0 26px; }
+  .job-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 6px 16px; flex-wrap: wrap;
+  }
+  .job-head h3 { margin: 0; font-size: 1.08rem; }
+  .job-head h3 span { font-weight: 400; color: var(--muted); }
+  .period { color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+  .project { margin: 2px 0 8px; color: var(--muted); font-style: italic; font-size: 0.95rem; }
+  .project a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  h4 { margin: 12px 0 2px; font-size: 0.95rem; }
+  .skills { display: grid; gap: 10px; }
+  .skills p { margin: 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; padding: 0; list-style: none; }
+  .tags li {
+    margin: 0; padding: 3px 10px; border-radius: 6px;
+    border: 1px solid var(--line); font-size: 0.85rem; color: var(--muted);
+  }
+  footer { margin-top: 36px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+  .print-btn {
+    border: 1px solid var(--line); background: transparent; color: var(--muted);
+    padding: 6px 12px; border-radius: 8px; font: inherit; font-size: 0.85rem; cursor: pointer;
+  }
+  .print-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+  @media (max-width: 640px) {
+    body { font-size: 15px; }
+    .page { margin: 0; padding: 28px 16px; border: 0; border-radius: 0; }
+    h1 { font-size: 1.7rem; }
+    .period { white-space: normal; }
+  }
+  @media print {
+    :root { --bg: #fff; --card: #fff; --text: #000; --muted: #444; --accent: #2b4c7e; --accent-soft: #fff; --line: #ccc; }
+    body { font-size: 11pt; }
+    .page { margin: 0; padding: 0; border: 0; max-width: none; }
+    .contacts a { padding: 0; }
+    .job { break-inside: avoid-page; }
+    footer { display: none; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <h1>Андрей Буянов</h1>
+    <p class="role">Game Designer · баланс боевых систем, CCG, экономика F2P</p>
+    <ul class="contacts">
+      <li><a href="https://t.me/Belafu" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6z"/></svg>
+        @Belafu</a></li>
+      <li><a href="mailto:antivenomstreet@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM19.2 7H4.8L12 11.4 19.2 7z"/></svg>
+        antivenomstreet@gmail.com</a></li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>О себе</h2>
+    <p>Геймдизайнер с опытом с 2019 года, основная специализация — баланс боевых систем и игровой экономики. С нуля спроектировал боевую систему и баланс карт CCG Call of Myth (Steam, Epic Games Store, Immutable), балансил персонажей и способности в батлере Cryptobots, настраивал экономику и баланс ивентов в World of Warships. Карточные игры и пошаговые RPG — мой основной жанр и как разработчика, и как игрока.</p>
+  </section>
+
+  <section class="achievements">
+    <h2>Ключевые достижения</h2>
+    <ul>
+      <li><strong>Call of Myth (CCG, Kadath Studio):</strong> с нуля спроектировал боевую систему, баланс карт и экономику; довёл игру от концепта до беты и демо в Steam, R7 на бете — 7,56%.</li>
+      <li><strong>Cryptobots (батлер, Playneta):</strong> баланс персонажей, способностей и боёвки от прототипа до беты.</li>
+      <li><strong>World of Warships (Wargaming / Lesta):</strong> баланс ивентовых квестов и экономики, помощь с балансом новых ивентовых кораблей; +18% игроков, доходящих до пейвола ивента, и +7% участников ивентов без просадки других метрик.</li>
+      <li><strong>Казуальный пазл (консалтинг, Kadath Studio):</strong> пересобрал кривую сложности и core loop — R1 вырос с 9% до 32%.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Опыт работы</h2>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Kadath Studio — <span>Game Designer</span></h3>
+        <span class="period">Январь 2023 — январь 2025</span>
+      </div>
+      <p class="project">Call of Myth — CCG по мифам Лавкрафта (<a href="https://store.steampowered.com/app/1409270" target="_blank" rel="noopener">Steam</a>, <a href="https://store.epicgames.com/p/call-of-myth-88e72b" target="_blank" rel="noopener">Epic Games Store</a>, Immutable) и консалтинг казуальных игр</p>
+      <h4>Баланс и геймдизайн Call of Myth</h4>
+      <ul>
+        <li>Спроектировал core gameplay и стартовый баланс боевой системы: параметры, стоимость и способности карт, синергии</li>
+        <li>Рассчитывал баланс и экономику: источники и стоки валют, награды, прогрессию игрока</li>
+        <li>Прорабатывал фичи и механики от концепта до реализации</li>
+        <li>Внедрил монетизацию, вёл и поддерживал актуальный GDD</li>
+        <li>Составлял роадмап, координировал разработчиков, художников и QA</li>
+        <li>Отвечал за нарративный дизайн проекта</li>
+      </ul>
+      <h4>Результаты</h4>
+      <ul>
+        <li>Довёл игру от концепта до беты и релиза демо в Steam, R7 на бете — 7,56%</li>
+        <li>Игра вышла в Epic Games Store и Immutable</li>
+      </ul>
+      <h4>Консалтинг казуальных и гиперказуальных игр</h4>
+      <ul>
+        <li>Кейс с пазлом: пересобрал кривую сложности, перестроил игровой цикл и момент показа первой рекламы — R1 вырос с 9% до 32%</li>
+        <li>Деконструировал игры для роста R1, R7, ARPPU и конверсии в платящих</li>
+        <li>Писал GDD и ТЗ на доработки, руководил командой разработки игры от концепта до релиза</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Playneta — <span>Game Designer</span></h3>
+        <span class="period">Май 2021 — июль 2022</span>
+      </div>
+      <p class="project">Cryptobots (батлер) и Kiss Kiss (социальная казуальная игра)</p>
+      <h4>Баланс Cryptobots</h4>
+      <ul>
+        <li>Разрабатывал core-механику батлера, баланс персонажей и их способностей, фичи боёвки</li>
+        <li>Довёл проект от прототипа до беты: все core-механики и работающая экономика</li>
+      </ul>
+      <h4>Kiss Kiss</h4>
+      <ul>
+        <li>Разработал и запустил механику, которая по итогам A/B-теста лучше конвертировала игроков в платящих и была раскатана на всю аудиторию</li>
+        <li>Проектировал A/B-тесты, анализировал результаты и менял интерфейс, онбординг и экономику ивентов</li>
+        <li>Адаптировал механики популярных гиперказуальных игр в ежемесячные ивенты, писал на них GDD</li>
+        <li>Писал GDD и ТЗ для художников, UI/UX-дизайнеров и Unity-разработчиков</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Kadath Studio — <span>Game Designer</span></h3>
+        <span class="period">Март 2020 — апрель 2021</span>
+      </div>
+      <p class="project">Call of Myth — CCG по мифам Лавкрафта, первый этап разработки</p>
+      <ul>
+        <li>Создал core gameplay, боевую систему и экономику с нуля</li>
+        <li>Написал первую версию GDD и поддерживал её актуальность</li>
+        <li>Довёл игру от концепта до беты и демо в Steam и Google Play</li>
+        <li>Составлял роадмап, координировал разработчиков, художников и QA</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Wargaming (Lesta Studio) — <span>Game Designer</span></h3>
+        <span class="period">Сентябрь 2019 — март 2020</span>
+      </div>
+      <p class="project">World of Warships — live-ops и ивенты</p>
+      <h4>Результаты</h4>
+      <ul>
+        <li>+18% игроков, доходящих до пейвола ивента, без ухудшения остальных метрик</li>
+        <li>+7% игроков, участвующих в ивентах</li>
+      </ul>
+      <h4>Обязанности</h4>
+      <ul>
+        <li>Помогал с балансом новых ивентовых кораблей для праздничного ивента</li>
+        <li>Настраивал экономику ивентов и баланс ивентовых квестов</li>
+        <li>Анализировал статистику ивентов и A/B-тестов</li>
+        <li>Составлял календарь ивентов, прорабатывал их тематику и визуальное оформление</li>
+        <li>Актуализировал GDD по ивентам и режимам</li>
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <h2>Навыки</h2>
+    <div class="skills">
+      <p><strong>Баланс:</strong> карты, персонажи, способности, боевые системы, синергии, прогрессия, кривые сложности, игровая экономика.</p>
+      <p><strong>Геймдизайн:</strong> core loop, механики и фичи от концепта до реализации, live-ops и ивенты, GDD и ТЗ.</p>
+      <p><strong>Анализ:</strong> A/B-тесты, статистика и метрики (R1, R7, конверсия), деконструкция конкурентов.</p>
+      <p><strong>Инструменты:</strong> Google Sheets, Unity (базовый уровень), Confluence, Jira, Figma, Miro.</p>
+    </div>
+    <ul class="tags">
+      <li>Баланс</li><li>Боевые системы</li><li>CCG</li><li>Card RPG</li><li>Синергии</li><li>Прогрессия</li>
+      <li>Экономика F2P</li><li>Core loop</li><li>GDD</li><li>Live-ops</li><li>A/B-тесты</li><li>Unity</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Игровой опыт</h2>
+    <div class="skills">
+      <p><strong>Card RPG, roguelike и пошаговые RPG:</strong> Darkest Dungeon (187 ч), Slay the Spire (50 ч), Darkest Dungeon II (50 ч), Black Book (42 ч), Crown Gambit (19 ч), Ring of Pain (10 ч).</p>
+      <p><strong>CCG:</strong> Magic: The Gathering, Hearthstone, Eternal, The Elder Scrolls: Legends, Gwent, Fable Fortune, Legends of Runeterra, Faeria.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Языки</h2>
+    <p>Русский — родной · Английский — рабочий уровень</p>
+  </section>
+
+  <footer>
+    <button class="print-btn" type="button" onclick="window.print()">Сохранить в PDF / распечатать</button>
+  </footer>
+</main>
+</body>
+</html>
